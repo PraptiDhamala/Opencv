@@ -20,7 +20,7 @@ def guess_the_number():
         elif guess > secret:
             print("Too high!")
         else:
-            print(f" You got it in {attempts} attempts.")
+            print(f" You got it {attempts} attempts.")
             break
 
 if __name__ == "__main__":
